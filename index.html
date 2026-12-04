@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal technology portfolio">
+  <title>Tejz| Tech Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">&lt;TEJASHWINI/&gt;</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">HELLO, WORLD! I'M</p>
+        <h1>TEJASHWINI<span>.</span></h1>
+        <h2>Technology Enthusiast |NEW Developer | Problem Solver</h2>
+        <p class="intro">I WANT TO build useful digital experiences, explore emerging technologies, and turn ideas into practical solutions.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View My Work</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative technology illustration">
+        <div class="orb"> &lt;/&gt; </div>
+        <span class="float f1">HTML</span><span class="float f2">CSS</span>
+        <span class="float f3">JS</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2>About <span>Me</span></h2>
+      <p class="section-copy">I am a motivated technology learner interested in software development, web technologies, and solving real-world problems. I enjoy learning new tools and collaborating on creative projects.</p>
+      <div class="quick-facts">
+        <div><strong>01</strong><span>Curious learner</span></div>
+        <div><strong>02</strong><span>Creative thinker</span></div>
+        <div><strong>03</strong><span>Team player</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2>Technical <span>Skills</span></h2>
+      <div class="skill-grid">
+        <div class="skill">HTML5</div><div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div><div class="skill">Python</div>
+        <div class="skill">C Programming</div><div class="skill">Git & GitHub</div>
+        <div class="skill">Responsive Design</div><div class="skill">Problem Solving</div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow">SELECTED WORK</p>
+      <h2>Featured <span>Projects</span></h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon">⌘</div><p class="tag">WEB DEVELOPMENT</p>
+          <h3>Personal Portfolio</h3>
+          <p>A responsive website to introduce myself, highlight my skills, and showcase my work.</p>
+          <a href="#" class="project-link">Add project link ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">▦</div><p class="tag">APPLICATION</p>
+          <h3>Project Two</h3>
+          <p>Replace this text with a short explanation of a project, the problem it solves, and the tools used.</p>
+          <a href="#" class="project-link">Add project link ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">⌁</div><p class="tag">TECHNOLOGY</p>
+          <h3>Project Three</h3>
+          <p>Showcase another project, academic activity, technical prototype, or practical experiment.</p>
+          <a href="#" class="project-link">Add project link ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Have a project in <span>mind?</span></h2>
+      <p class="section-copy">I would love to hear from you. Update the details below with your own contact information.</p>
+      <a class="button primary" href="mailto:yourname@example.com">tejashwini@email.com</a>
+      <div class="socials"><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Resume</a></div>
+
+      <div class="form-box">
+        <h3>Send me a message</h3>
+        <p class="form-note">Fill in the form and I'll reply soon.</p>
+        <form id="contactForm">
+          <label>Name
+            <input type="text" name="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+          <label>Subject
+            <input type="text" name="subject">
+          </label>
+          <label>Message
+            <textarea name="message" required></textarea>
+          </label>
+          <button type="submit" class="submit-btn">Send message</button>
+          <p id="status"></p>
+        </form>
+      </div>
+
+    </section>
+    
+
+  </main>
+
+  <footer>© <span id="year"></span> TEJASHWINI. Built with HTML, CSS & JavaScript.</footer>
+</body>
+</html>
